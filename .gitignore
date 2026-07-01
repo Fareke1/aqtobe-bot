@@ -1,0 +1,5 @@
+.env
+credentials.json
+failed_requests.txt
+__pycache__/
+*.pyc
